@@ -1,0 +1,9 @@
+# Add this block under `mcp_servers:` in ~/.hermes/config.yaml
+mcp_servers:
+  tinkoff:
+    command: tinkoff-trader-mcp
+    env:
+      TINKOFF_TOKEN: t.REPLACE_WITH_YOUR_TOKEN
+      TINKOFF_ACCOUNT_ID: "REPLACE_WITH_ACCOUNT_ID"
+      TINKOFF_MODE: sandbox
+      # TINKOFF_LIVE_TRADING: YES_I_KNOW  # uncomment ONLY when ready

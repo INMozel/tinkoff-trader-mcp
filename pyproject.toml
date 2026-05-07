@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tinkoff-trader-mcp"
+version = "0.1.0"
+description = "Autonomous trading MCP server for Tinkoff Invest API — analysis, backtest, execution, reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hermes de Mozel" }]
+keywords = ["mcp", "trading", "tinkoff", "invest", "ai-agent", "autonomous"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "mcp>=1.0.0",
+    "t-tech-investments>=0.1.0",
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "statsmodels>=0.14",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio", "ruff", "mypy"]
+
+[project.scripts]
+tinkoff-trader-mcp = "tinkoff_trader_mcp.server:main"
+
+[project.urls]
+Repository = "https://github.com/mozel-igor/tinkoff-trader-mcp"
+Issues = "https://github.com/mozel-igor/tinkoff-trader-mcp/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tinkoff_trader_mcp"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

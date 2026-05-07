@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tinkoff": {
+      "command": "tinkoff-trader-mcp",
+      "env": {
+        "TINKOFF_TOKEN": "t.REPLACE_WITH_YOUR_TOKEN",
+        "TINKOFF_ACCOUNT_ID": "REPLACE_WITH_ACCOUNT_ID",
+        "TINKOFF_MODE": "sandbox"
+      }
+    }
+  }
+}
